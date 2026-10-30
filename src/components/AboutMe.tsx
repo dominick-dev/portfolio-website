@@ -5,14 +5,15 @@ function AboutMe() {
       <div className="space-y-4">
         <p>
           I&apos;m a <b>software engineer</b> currently working at Leonardo DRS RADA
-          Technologies. Also, I recently graduated from the University of Pennsylvania
-          with a <b>Master&apos;s in Computer and Information Technology</b>.
+          Technologies. Also, I graduated from the University of Pennsylvania
+          with a <b>Master&apos;s in Computer and Information Technology</b> just about a year ago.
         </p>
         <p>
-          I&apos;m now enjoying the free time I now have after graduation
+          I&apos;m enjoying the free time I now have after graduation
           by working on building some software projects I've had on the 
-          backburner. Currently working on a chat application in C to explore
-          networking.
+          backburner. My last project was on a chat application in C to explore
+          networking. Current project is an <b>automobile multi-object tracker</b> that reads
+          a real-world automotive radar point cloud dataset written in C++.
         </p>
         <p>
           My background blends <b>software, data, and research</b> - driven by a
@@ -29,10 +30,9 @@ function AboutMe() {
           Right now, I’m focused on:
         </h3>
         <ul className="list-disc pl-5 space-y-1">
-          <li>Finishing up a terminal based chat application in C</li>
-          <li>Learning rust for my next project</li>
+          <li>Writing an automotive MOT in C++ to maximize my radar and C++ fun</li>
           <li>Learning Vim because speed</li>
-          <li>Leetcoding to sharpen my DS&A skills</li>
+          <li>~Passivley~ Leetcoding for my DS&A skills</li>
         </ul>
       </div>
     </div>
