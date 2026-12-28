@@ -6,7 +6,7 @@ function AboutMe() {
         <p>
           I&apos;m a <b>software engineer</b> currently working at Leonardo DRS RADA
           Technologies. Also, I graduated from the University of Pennsylvania
-          with a <b>Master&apos;s in Computer and Information Technology</b> just about a year ago.
+          with a <b>Master&apos;s in Computer and Information Technology</b> just over a year ago.
         </p>
         <p>
           I&apos;m enjoying the free time I now have after graduation
