@@ -6,8 +6,25 @@ import { Separator } from "@/components/ui/separator";
 import type { Project } from "@/components/ProjectCard";
 
 const projects: Project[] = [
- {
+  {
     id: 1,
+    title: "Automobile Multi-Object Tracker",
+    summary:
+      "A radar-only multi-object tracker for self-driving cars written in C++20",
+    details:
+      "A radar-only multi-object tracker for self-driving cars built from scratch in C++20. It assembles scans from four unsynchronized radars into 75 ms frames, removes ego-vehicle motion, filters static clutter, clusters detections with DBSCAN, and tracks objects via Hungarian matching and a position-and-Doppler Kalman filter. Scored on the 26 RadarScenes validation sequences, it reaches 0.497 MOTA while running at ~0.1 ms per frame (~700x faster than real time).",
+    img: "/automobile_mot.gif",
+    technologies: [
+      "C++20",
+      "Eigen",
+      "CMake",
+      "HDF5",
+      "GoogleTest",
+      "Python"],
+    githubLink: "https://github.com/dominick-dev/automobile-MOT",
+  },
+  {
+    id: 2,
     title: "Cloud Based Distributed Search Engine",
     summary: "A full stack distributed search engine built with Java",
     details:
@@ -23,7 +40,7 @@ const projects: Project[] = [
     githubLink: "",
   },
   {
-    id: 2,
+    id: 3,
     title: "RAG Chatbot",
     summary: "A clinical research focused AI chatbot",
     details:
@@ -40,7 +57,7 @@ const projects: Project[] = [
     githubLink: "https://github.com/dominick-dev/CRC-ChatBot",
   },
   {
-    id: 3,
+    id: 4,
     title: "BookBase",
     summary: "A data-driven web app for book discovery",
     details:
@@ -57,7 +74,7 @@ const projects: Project[] = [
     githubLink: "https://github.com/dominick-dev/BookBase",
   },
   {
-    id: 4,
+    id: 5,
     title: "Chord DHT + Search Engine",
     summary: "A distributed search engine using a Chord-based DHT",
     details:
@@ -67,7 +84,7 @@ const projects: Project[] = [
     githubLink: "",
   },
   {
-    id: 5,
+    id: 6,
     title: "Real-Time Messenger",
     summary:
       "A real-time chat application with real-time messaging, authentication, and media sharing",
@@ -86,7 +103,7 @@ const projects: Project[] = [
     githubLink: "https://github.com/dominick-dev/real-time-messenger",
   },
   {
-    id: 6,
+    id: 7,
     title: "Portfolio Website",
     summary: "You’re looking at it! Showcasing skills and projects",
     details:
@@ -96,7 +113,7 @@ const projects: Project[] = [
     githubLink: "https://github.com/dominick-dev/portfolio-website",
   },
   {
-    id: 7,
+    id: 8,
     title: "OpenData Philly Analysis",
     summary: "A terminal-based, Philadelphia focused data analysis tool ",
     details:
@@ -111,7 +128,7 @@ const projects: Project[] = [
     githubLink: "",
   },
   {
-    id: 8,
+    id: 9,
     title: "YouTube Clone",
     summary: "A simplified YouTube clone built with full-stack architecture",
     details:

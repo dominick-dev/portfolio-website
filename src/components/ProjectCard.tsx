@@ -66,6 +66,7 @@ function ProjectCard({ project, isExpanded, onClick, innerRef }: Props) {
             src={project.img}
             alt={`${project.title} preview`}
             fill
+            unoptimized={project.img.endsWith(".gif")}
             className="object-cover"
           />
         </div>
