@@ -9,17 +9,17 @@ function AboutMe() {
           with a <b>Master&apos;s in Computer and Information Technology</b> just over a year ago.
         </p>
         <p>
-          I&apos;m enjoying the free time I now have after graduation
-          by working on building some software projects I've had on the 
-          backburner. My last project was on a chat application in C to explore
-          networking. Current project is an <b>automobile multi-object tracker</b> that reads
-          a real-world automotive radar point cloud dataset written in C++.
+          In my free time I&apos;ve been spending some time building software projects to explore interests
+          and continue to learn new things. I recently finished <b>automobile multi-object tracker</b> written
+          in C++ that reads a real-world automotive radar dataset.
+          My project before that was on a chat application in C to explore
+          networking.
         </p>
         <p>
           My background blends <b>software, data, and research</b> - driven by a
           strong interest in building tools that solve real-world problems. When
           I&apos;m not programming, you&apos;ll find me tinkering with my
-          espresso machine, spending time with my family, or petting every dog I
+          espresso machine, bouldering, spending time with my family, or petting every dog I
           meet.
         </p>
       </div>
